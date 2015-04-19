@@ -1,0 +1,1 @@
+# Zh Hans Translation Tips and Common Rules.
